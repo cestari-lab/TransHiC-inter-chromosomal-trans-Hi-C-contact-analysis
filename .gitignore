@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.cool
+*.mcool
+*.hic
+trans_results/
+.DS_Store
