@@ -57,10 +57,7 @@ For each condition:
 - The script uses the values stored in the `.cool` file as they are. In our analysis these were KR-balanced, depth-matched 5 kb matrices.
 - With millions of trans contacts, the chi-square test calls almost every pair significant. Use log2FC to judge effect size, and the adjusted p-value only as a filter.
 
-## Citation
+## Author
 
-If you use this code, please cite the accompanying paper (reference to be added).
+Lissa Cruz Saavedra — McGill University
 
-## License
-
-MIT, see `LICENSE`.
